@@ -1,8 +1,8 @@
 class Nwp500Monitor < Formula
   desc "Log a Navien NWP500 water heater and view its charts in a web browser"
   homepage "https://github.com/KnuckleBob/nwp500-monitor"
-  url "https://github.com/KnuckleBob/nwp500-monitor/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "1a2b36bbf128dc2f0fe1254a96bfe662371f798f95b1616a07fd6a4fa3343377"
+  url "https://github.com/KnuckleBob/nwp500-monitor/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "65ec54cb2257a287102b992c06ccc267dde69bacf4ac8ee53a2ab6d30d2143d2"
   license "MIT"
 
   depends_on macos: :tahoe
